@@ -1,4 +1,4 @@
-# Abdul Saboor — Automation Freelancer
+# trending70's — Automation Freelancer
 
 I build practical automation for small businesses: Google Sheets & Apps Script systems, n8n/Make workflows, website AI FAQ chatbots, and custom dashboards. Everything runs in the client's own accounts — no password sharing, no surprise running costs.
 
